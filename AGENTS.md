@@ -46,6 +46,6 @@
 
 # File deletion
 
-删除文件或目录时，必须将其移至系统回收站，禁止永久删除、通过编写代码删除、使用会直接删除文件或目录的命令（如 `rm`、`rm -rf`、`unlink`、`rmdir`、`find ... -delete`、`del`、`erase`、`rd`、`rmdir /s /q`、`Remove-Item`、`Remove-Item -Recurse -Force`、`git rm`、`git clean -fd`）。
+删除文件或目录时，必须将其移至系统回收站，禁止永久删除，禁止通过编写代码删除，禁止使用会直接删除文件或目录的命令（如 `rm`、`rm -rf`、`unlink`、`rmdir`、`find ... -delete`、`del`、`erase`、`rd`、`rmdir /s /q`、`Remove-Item`、`Remove-Item -Recurse -Force`、`git rm`、`git clean -fd`）。
 
 文件或目录移至系统回收站后，向用户列出已删除的文件或目录及原路径。如果文件或目录无法移至系统回收站，取消该文件或目录的删除，向用户说明失败原因并列出原路径，交由用户处理。
